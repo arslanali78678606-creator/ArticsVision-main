@@ -6,13 +6,48 @@ datasource db {
   provider = "sqlite"
 }
 
-model ContactSubmission {
+// Newsletter subscribers
+model NewsletterSubscriber {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+// Pricing plans
+model PricingPlan {
+  id     Int     @id @default(autoincrement())
+  name   String
+  price  Float
+  active Boolean @default(true)
+  sort   Int
+}
+
+// Services
+model Service {
+  id          Int     @id @default(autoincrement())
+  title       String
+  description String?  // optional
+  features    Json?    // optional
+  icon        String?  // optional
+  image       String?  // optional
+  sort        Int
+  active      Boolean @default(true)
+}
+
+// Testimonials
+model Testimonial {
+  id      Int      @id @default(autoincrement())
+  name    String
+  message String
+  active  Boolean  @default(true)
+}
+
+mmodel ContactSubmission {
   id        Int      @id @default(autoincrement())
   name      String
   email     String
-  website   String?
-  budget    String?
+  website   String?   // optional
+  budget    String?   // optional
   message   String
   createdAt DateTime @default(now())
-  read      Boolean  @default(false)
 }
