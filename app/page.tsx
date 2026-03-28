@@ -191,18 +191,18 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link
-              href="/pricing"
+              href="/contact"
               className="group inline-flex items-center gap-2 px-8 py-4 text-white font-semibold rounded-full hover:shadow-xl hover:shadow-[#2dd4b0]/25 transition-all duration-300 hover:-translate-y-1"
               style={{ background: 'linear-gradient(135deg, #14b89a, #f97316)' }}
             >
-              View Pricing
+              Get Free Proposal
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link
-              href="/contact"
+              href="/case-studies"
               className="inline-flex items-center gap-2 px-8 py-4 glass text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300 hover:-translate-y-1"
             >
-              Get Free Proposal
+              View Case Studies
             </Link>
           </div>
 
@@ -488,10 +488,10 @@ export default function Home() {
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link
-              href="/pricing"
+              href="/case-studies"
               className="inline-flex items-center gap-2 px-10 py-5 glass text-white font-semibold rounded-full text-lg hover:bg-white/10 transition-all duration-300"
             >
-              See Pricing
+              View Case Studies
             </Link>
           </div>
         </div>

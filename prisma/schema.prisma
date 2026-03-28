@@ -42,12 +42,13 @@ model Testimonial {
   active  Boolean  @default(true)
 }
 
-mmodel ContactSubmission {
+model ContactSubmission {
   id        Int      @id @default(autoincrement())
   name      String
   email     String
-  website   String?   // optional
-  budget    String?   // optional
+  website   String?
+  budget    String?
   message   String
+  read      Boolean  @default(false)
   createdAt DateTime @default(now())
 }

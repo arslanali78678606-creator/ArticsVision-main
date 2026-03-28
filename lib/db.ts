@@ -6,12 +6,11 @@ const globalForPrisma = globalThis as unknown as {
     prisma: PrismaClient | undefined;
 };
 
-function createPrismaClient(): PrismaClient {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const Database = require("better-sqlite3");
-    const db = new Database(path.resolve(process.cwd(), "dev.db"));
-    const adapter = new PrismaBetterSqlite3(db);
-    return new PrismaClient({ adapter });
+function createPrismaClient() {
+    const dbPath = path.resolve(process.cwd(), "dev.db");
+    const adapter = new PrismaBetterSqlite3({ url: `file:${dbPath}` });
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    return new PrismaClient({ adapter } as any);
 }
 
 export const prisma = globalForPrisma.prisma ?? createPrismaClient();
