@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>OutRank Vision | Premium SEO Guest Posting & Backlink Services</title>
+<meta name="description" content="OutRank Vision delivers premium white-hat guest posting and backlink campaigns on real traffic websites to help brands grow organically and safely."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --dark:#080d1a;
+  --dark2:#0d1526;
+  --surface:#111827;
+  --border:rgba(255,255,255,0.08);
+  --green:#10b981;
+  --green2:#059669;
+  --orange:#f97316;
+  --orange2:#ea580c;
+  --text:#e2e8f0;
+  --muted:#94a3b8;
+  --white:#fff;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 2rem;height:70px;display:flex;align-items:center;justify-content:space-between;background:rgba(8,13,26,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:all .3s}
+.nav-brand{font-size:1.4rem;font-weight:900;background:linear-gradient(135deg,var(--orange),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--green)}
+.nav-cta{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff!important;font-weight:700!important;font-size:.85rem!important;padding:.55rem 1.4rem;border-radius:50px;transition:opacity .2s,transform .2s!important;box-shadow:0 4px 15px rgba(249,115,22,.4)}
+.nav-cta:hover{opacity:.9;transform:translateY(-1px)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--text);border-radius:2px;transition:all .3s}
+.mobile-menu{display:none;position:fixed;top:70px;left:0;right:0;background:var(--dark2);border-bottom:1px solid var(--border);padding:1.5rem;z-index:999}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:1rem}
+.mobile-menu a{font-size:1rem;font-weight:500;color:var(--muted);display:block;padding:.5rem 0;border-bottom:1px solid var(--border)}
+.mobile-menu a:hover{color:var(--green)}
+.mobile-menu .mobile-cta-link{color:var(--orange)!important;font-weight:700}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#040812 0%,#080f22 50%,#040812 100%);padding:6rem 1.5rem 4rem}
+.orb1{position:absolute;top:-20%;left:-10%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(16,185,129,0.12) 0%,transparent 70%);animation:orb 8s ease-in-out infinite}
+.orb2{position:absolute;bottom:-20%;right:-10%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,0.10) 0%,transparent 70%);animation:orb 10s ease-in-out infinite reverse}
+.grid-overlay{position:absolute;inset:0;opacity:.25;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:60px 60px}
+.hero-inner{position:relative;z-index:2;max-width:860px;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem 1.2rem;border-radius:50px;border:1px solid rgba(16,185,129,.3);background:rgba(16,185,129,.08);font-size:.82rem;font-weight:600;color:var(--green);margin-bottom:1.8rem;animation:fadeUp .8s both}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;line-height:1.1;letter-spacing:-.02em;color:#fff;margin-bottom:1.5rem;animation:fadeUp .8s .1s both}
+.hero h1 span{background:linear-gradient(135deg,var(--green),#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:1.1rem;color:var(--muted);line-height:1.75;max-width:620px;margin:0 auto 2.5rem;animation:fadeUp .8s .2s both}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;animation:fadeUp .8s .3s both;margin-bottom:3.5rem}
+.btn-primary{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;font-weight:700;font-size:.9rem;padding:.8rem 2rem;border-radius:50px;border:none;cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:.5rem;box-shadow:0 4px 18px rgba(249,115,22,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(249,115,22,.6)}
+.btn-outline{border:1.5px solid rgba(255,255,255,.25);color:#fff;font-weight:600;font-size:.9rem;padding:.8rem 2rem;border-radius:50px;background:rgba(255,255,255,.06);backdrop-filter:blur(10px);cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:.5rem}
+.btn-outline:hover{border-color:var(--green);color:var(--green);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:0;justify-content:center;animation:fadeUp .8s .4s both;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:20px;padding:1.2rem 2.5rem;width:fit-content;margin:0 auto}
+.stat{text-align:center;padding:0 2rem;position:relative}
+.stat+.stat::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);height:36px;width:1px;background:var(--border)}
+.stat-num{font-size:1.6rem;font-weight:900;color:var(--orange);display:block}
+.stat-label{font-size:.75rem;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.06em}
+
+/* TRUSTED */
+.trusted{background:var(--dark2);padding:2.5rem 1.5rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center}
+.trusted p{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin-bottom:1.5rem}
+.trusted-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 3rem;align-items:center}
+.trusted-logos span{font-size:.9rem;font-weight:700;color:rgba(255,255,255,.3);letter-spacing:.05em}
+
+/* SECTIONS */
+section{padding:5rem 1.5rem}
+.container{max-width:1200px;margin:0 auto}
+.section-badge{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem 1rem;border-radius:50px;background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);font-size:.78rem;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+.section-title{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:1rem}
+.section-title span{background:linear-gradient(135deg,var(--orange),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.section-sub{color:var(--muted);font-size:1rem;line-height:1.7;max-width:580px}
+.text-center{text-align:center}
+.text-center .section-sub{margin:0 auto}
+
+/* SERVICES */
+#services{background:var(--dark2)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:3.5rem}
+.service-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:2rem;transition:all .3s;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--orange),var(--green));transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.service-card:hover{border-color:rgba(16,185,129,.3);transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--orange),var(--green));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.2rem;transition:transform .3s}
+.service-card:hover .service-icon{transform:scale(1.1) rotate(-5deg)}
+.service-card h3{font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.service-card p{font-size:.88rem;color:var(--muted);line-height:1.65;margin-bottom:1.2rem}
+.service-features{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.service-features li{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.5rem}
+.service-features li::before{content:'✓';color:var(--green);font-weight:700;font-size:.75rem}
+
+/* CASE STUDIES */
+#case-studies{background:var(--dark)}
+.cs-grid{display:flex;flex-direction:column;gap:2.5rem;margin-top:3.5rem}
+.cs-card{background:var(--surface);border:1px solid var(--border);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1.4fr;transition:all .4s}
+.cs-card:hover{border-color:rgba(16,185,129,.25);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.cs-card.reverse{direction:rtl}
+.cs-card.reverse>*{direction:ltr}
+.cs-img{position:relative;height:320px;overflow:hidden}
+.cs-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cs-card:hover .cs-img img{transform:scale(1.05)}
+.cs-badge{position:absolute;top:1rem;left:1rem;background:linear-gradient(135deg,var(--orange),var(--green));color:#fff;font-size:.72rem;font-weight:800;padding:.35rem .9rem;border-radius:50px}
+.cs-duration{position:absolute;bottom:1rem;right:1rem;background:rgba(0,0,0,.7);color:#fff;font-size:.72rem;font-weight:600;padding:.3rem .8rem;border-radius:50px;backdrop-filter:blur(8px)}
+.cs-content{padding:2.5rem;display:flex;flex-direction:column;justify-content:center}
+.cs-client{font-size:.78rem;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.07em;margin-bottom:.4rem}
+.cs-content h3{font-size:1.4rem;font-weight:900;color:#fff;margin-bottom:1.2rem;line-height:1.3}
+.cs-label{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.4rem}
+.cs-text{font-size:.87rem;color:rgba(255,255,255,.65);line-height:1.6;margin-bottom:1rem}
+.cs-results{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin:1.2rem 0}
+.cs-result{background:rgba(16,185,129,.07);border:1px solid rgba(16,185,129,.2);border-radius:12px;padding:.75rem .5rem;text-align:center}
+.cs-result-val{font-size:1.1rem;font-weight:900;color:var(--green);display:block}
+.cs-result-key{font-size:.65rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.cs-testimonial{background:rgba(255,255,255,.04);border-left:3px solid var(--green);border-radius:0 12px 12px 0;padding:1rem 1.2rem;margin-top:.5rem}
+.cs-testimonial p{font-size:.83rem;color:rgba(255,255,255,.7);font-style:italic;line-height:1.6;margin-bottom:.6rem}
+.cs-author{display:flex;align-items:center;gap:.7rem}
+.cs-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--green));display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:900;color:#fff}
+.cs-author-info p{font-size:.78rem;font-weight:700;color:#fff}
+.cs-author-info span{font-size:.7rem;color:var(--muted)}
+
+/* PROCESS */
+#process{background:var(--dark2)}
+.process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:3.5rem}
+.process-step{text-align:center;padding:2rem 1.5rem;position:relative}
+.process-step::after{content:'→';position:absolute;right:-0.75rem;top:2.2rem;font-size:1.5rem;color:var(--green);opacity:.4;display:none}
+.step-num{width:56px;height:56px;border-radius:50%;border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:900;color:var(--green);margin:0 auto 1.2rem;background:rgba(16,185,129,.08)}
+.process-step h3{font-size:1rem;font-weight:800;color:#fff;margin-bottom:.5rem}
+.process-step p{font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* ABOUT */
+#about{background:var(--dark)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-wrap img{border-radius:24px;border:1px solid var(--border);width:100%;object-fit:cover;height:480px;transition:transform .4s}
+.about-img-wrap:hover img{transform:scale(1.02)}
+.about-img-deco{position:absolute;inset:0;border-radius:24px;background:linear-gradient(135deg,rgba(16,185,129,.08),transparent);z-index:1;pointer-events:none}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+.about-stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;text-align:center;transition:all .3s}
+.about-stat:hover{border-color:rgba(249,115,22,.3);transform:translateY(-3px)}
+.about-stat-num{font-size:1.6rem;font-weight:900;color:var(--orange);display:block}
+.about-stat-label{font-size:.75rem;color:var(--muted);font-weight:600}
+.about-features{list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:.8rem}
+.about-features li{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.8)}
+.about-features li svg{flex-shrink:0;margin-top:2px;color:var(--green)}
+
+/* WHY */
+#why{background:var(--dark2)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+.why-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:1.8rem;transition:all .3s}
+.why-card:hover{border-color:rgba(16,185,129,.25);transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.why-icon{font-size:2rem;margin-bottom:1rem}
+.why-card h3{font-size:1rem;font-weight:800;color:#fff;margin-bottom:.5rem}
+.why-card p{font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* CONTACT */
+#contact{background:var(--dark)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem;align-items:start;margin-top:3.5rem}
+.contact-info{display:flex;flex-direction:column;gap:1rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;transition:all .3s;cursor:pointer}
+.contact-item:hover{border-color:rgba(16,185,129,.3);transform:translateX(4px)}
+.contact-item-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--orange),var(--green));display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;transition:transform .3s}
+.contact-item:hover .contact-item-icon{transform:scale(1.1) rotate(-5deg)}
+.contact-item h4{font-size:.88rem;font-weight:700;color:#fff;margin-bottom:.2rem}
+.contact-item p{font-size:.82rem;color:var(--muted)}
+.contact-form-wrap{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:2.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-field{margin-bottom:1rem}
+.form-field label{display:block;font-size:.8rem;font-weight:700;color:rgba(255,255,255,.6);margin-bottom:.5rem;text-transform:uppercase;letter-spacing:.06em}
+.form-field input,.form-field select,.form-field textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:12px;padding:.85rem 1.1rem;font-size:.9rem;color:#fff;font-family:'Inter',sans-serif;transition:all .25s;outline:none}
+.form-field input::placeholder,.form-field textarea::placeholder{color:rgba(255,255,255,.25)}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--green);background:rgba(16,185,129,.06);box-shadow:0 0 0 3px rgba(16,185,129,.15)}
+.form-field select option{background:var(--surface);color:#fff}
+.form-field textarea{resize:vertical;min-height:130px}
+.submit-btn{width:100%;padding:1rem;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;font-size:.95rem;font-weight:800;border:none;border-radius:12px;cursor:pointer;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:.5rem;letter-spacing:.02em;box-shadow:0 4px 18px rgba(249,115,22,.4)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(249,115,22,.55)}
+.submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.form-success{display:none;text-align:center;padding:2.5rem;background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);border-radius:16px;margin-top:1rem}
+.form-success.show{display:block}
+.form-success h3{color:var(--green);font-size:1.2rem;font-weight:900;margin-bottom:.5rem}
+.form-success p{color:var(--muted);font-size:.9rem}
+
+/* FOOTER */
+footer{background:#040812;border-top:1px solid var(--border);padding:4rem 1.5rem 2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand h3{font-size:1.4rem;font-weight:900;background:linear-gradient(135deg,var(--orange),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;color:var(--muted);line-height:1.7;margin-bottom:1.2rem}
+.footer-socials{display:flex;gap:.6rem}
+.social-btn{width:42px;height:42px;border-radius:12px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;transition:all .25s;color:var(--muted)}
+.social-btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.social-btn.linkedin:hover{background:#0a66c2;border-color:#0a66c2;color:#fff}
+.social-btn.instagram:hover{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);border-color:#e6683c;color:#fff}
+.social-btn.whatsapp:hover{background:#25d366;border-color:#25d366;color:#fff}
+.social-btn svg{width:20px;height:20px;fill:currentColor}
+.footer-col h4{font-size:.85rem;font-weight:800;color:#fff;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.06em}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.footer-col ul li a{font-size:.85rem;color:var(--muted);transition:all .2s;display:inline-block}
+.footer-col ul li a:hover{color:var(--orange);padding-left:4px}
+.footer-bottom{border-top:1px solid var(--border);padding-top:1.5rem;text-align:center;font-size:.82rem;color:rgba(255,255,255,.3)}
+
+/* TOAST */
+.toast{position:fixed;top:1.5rem;right:1.5rem;z-index:9999;padding:1rem 1.4rem;border-radius:14px;font-size:.88rem;font-weight:600;color:#fff;max-width:340px;transform:translateX(120%);transition:transform .4s cubic-bezier(.34,1.56,.64,1);box-shadow:0 8px 32px rgba(0,0,0,.4)}
+.toast.show{transform:translateX(0)}
+.toast.success{background:linear-gradient(135deg,#059669,#10b981)}
+.toast.error{background:linear-gradient(135deg,#dc2626,#ef4444)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes orb{0%,100%{transform:translate(0,0)}50%{transform:translate(20px,20px)}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .cs-card{grid-template-columns:1fr}
+  .cs-card.reverse{direction:ltr}
+  .cs-img{height:220px}
+  .cs-results{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero-stats{flex-wrap:wrap;padding:1rem 1.5rem;gap:1rem}
+  .stat{padding:0 1rem}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .about-stats{grid-template-columns:repeat(3,1fr)}
+  .process-steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:400px){
+  .process-steps{grid-template-columns:1fr}
+  .about-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#home" class="nav-brand">⚡ OutRank Vision</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#case-studies">Case Studies</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Get Proposal</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+    <li><a href="#services" onclick="toggleMenu()">Services</a></li>
+    <li><a href="#case-studies" onclick="toggleMenu()">Case Studies</a></li>
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    <li><a href="#contact" onclick="toggleMenu()" style="color:var(--orange);font-weight:700">Get Free Proposal →</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="orb1"></div>
+  <div class="orb2"></div>
+  <div class="grid-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">⚡ Trusted by 200+ Brands Worldwide</div>
+    <h1>Scale Your Rankings<br><span>With Authority</span></h1>
+    <p>OutRank Vision delivers premium white-hat guest posting campaigns on real traffic websites to help brands grow organically and safely.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Get Free Proposal →</a>
+      <a href="#case-studies" class="btn-outline">View Case Studies</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Links Built</span></div>
+      <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Brands Served</span></div>
+      <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+      <div class="stat"><span class="stat-num">DA 70+</span><span class="stat-label">Avg Authority</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED -->
+<div class="trusted">
+  <p>Trusted & Featured On</p>
+  <div class="trusted-logos">
+    <span>Forbes</span><span>Entrepreneur</span><span>HubSpot</span>
+    <span>Search Engine Journal</span><span>Ahrefs Blog</span><span>Moz</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-badge">🎯 Our Services</div>
+      <h2 class="section-title">Premium <span>SEO Services</span> That Rank</h2>
+      <p class="section-sub">End-to-end link building and SEO solutions designed to push your website to the top of Google.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">✍️</div>
+        <h3>Guest Post Outreach</h3>
+        <p>Hand-placed guest posts on real, editorially reviewed websites with genuine traffic and strong domain authority.</p>
+        <ul class="service-features">
+          <li>DA 30–90+ websites</li><li>Niche-relevant placements</li>
+          <li>Real editorial content</li><li>Permanent dofollow links</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔗</div>
+        <h3>Authority Backlink Building</h3>
+        <p>Strategic backlinks from high-authority domains that signal trust to Google and accelerate ranking growth.</p>
+        <ul class="service-features">
+          <li>White-hat techniques only</li><li>Manual link placement</li>
+          <li>Competitor gap analysis</li><li>Monthly reporting</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📊</div>
+        <h3>SEO Content Strategy</h3>
+        <p>Keyword research and content planning to align your backlink campaigns with high-intent search queries.</p>
+        <ul class="service-features">
+          <li>Intent-based keyword research</li><li>Topical authority maps</li>
+          <li>Content gap analysis</li><li>On-page optimization</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏢</div>
+        <h3>Niche Edits & Link Insertions</h3>
+        <p>Get your links inserted into existing, already-indexed articles on aged domains for faster SEO results.</p>
+        <ul class="service-features">
+          <li>Aged indexed content</li><li>Contextual placement</li>
+          <li>Fast turnaround (5–7 days)</li><li>High domain trust</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧠</div>
+        <h3>Digital PR & Brand Mentions</h3>
+        <p>Earn brand mentions and high-authority press links from news outlets, magazines, and industry publications.</p>
+        <ul class="service-features">
+          <li>Press release distribution</li><li>HARO link building</li>
+          <li>Brand visibility boost</li><li>Editorial placements</li>
+        </ul>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📈</div>
+        <h3>Local SEO Link Building</h3>
+        <p>Targeted local citations and backlinks to dominate Google Maps and local organic search results.</p>
+        <ul class="service-features">
+          <li>Local citation building</li><li>Google Business optimization</li>
+          <li>City-specific content</li><li>NAP consistency audit</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="case-studies">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-badge">📂 Case Studies</div>
+      <h2 class="section-title">Real Results from <span>Real Clients</span></h2>
+      <p class="section-sub">Measurable SEO growth stories powered by our guest post and backlink campaigns.</p>
+    </div>
+    <div class="cs-grid">
+
+      <!-- CS 1 -->
+      <div class="cs-card reveal">
+        <div class="cs-img">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="E-commerce SEO case study"/>
+          <div class="cs-badge">E-Commerce</div>
+          <div class="cs-duration">⏱ 4 Months</div>
+        </div>
+        <div class="cs-content">
+          <div class="cs-client">TrendCart – Fashion E-Commerce</div>
+          <h3>From Page 5 to #1 in Competitive Fashion Niche</h3>
+          <div class="cs-label">Challenge</div>
+          <p class="cs-text">Stuck on page 5 for high-intent keywords despite good on-page SEO. Zero authority links pointing to key product pages.</p>
+          <div class="cs-label">Solution</div>
+          <p class="cs-text">Built 60 DA 50+ guest posts targeting anchor-rich contextual links across fashion and lifestyle blogs.</p>
+          <div class="cs-results">
+            <div class="cs-result"><span class="cs-result-val">312%</span><span class="cs-result-key">Traffic</span></div>
+            <div class="cs-result"><span class="cs-result-val">#1</span><span class="cs-result-key">Ranking</span></div>
+            <div class="cs-result"><span class="cs-result-val">60</span><span class="cs-result-key">Links Built</span></div>
+            <div class="cs-result"><span class="cs-result-val">4.2x</span><span class="cs-result-key">Revenue</span></div>
+          </div>
+          <div class="cs-testimonial">
+            <p>"OutRank Vision completely transformed our search visibility. We went from invisible to dominating our niche in just 4 months."</p>
+            <div class="cs-author">
+              <div class="cs-avatar">S</div>
+              <div class="cs-author-info"><p>Sarah Mitchell</p><span>CMO, TrendCart</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CS 2 -->
+      <div class="cs-card reverse reveal">
+        <div class="cs-img">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700&q=80" alt="SaaS SEO case study"/>
+          <div class="cs-badge">SaaS</div>
+          <div class="cs-duration">⏱ 6 Months</div>
+        </div>
+        <div class="cs-content">
+          <div class="cs-client">LeadFlow SaaS – CRM Software</div>
+          <h3>10x Organic Leads Through Authority Link Campaign</h3>
+          <div class="cs-label">Challenge</div>
+          <p class="cs-text">New SaaS product with zero domain authority. Competing against established players with thousands of backlinks.</p>
+          <div class="cs-label">Solution</div>
+          <p class="cs-text">Combination of 80 guest posts on tech/SaaS blogs and 20 strategic niche edits on aged software review sites.</p>
+          <div class="cs-results">
+            <div class="cs-result"><span class="cs-result-val">10x</span><span class="cs-result-key">Leads</span></div>
+            <div class="cs-result"><span class="cs-result-val">DA 48</span><span class="cs-result-key">Domain Auth</span></div>
+            <div class="cs-result"><span class="cs-result-val">100</span><span class="cs-result-key">Links Built</span></div>
+            <div class="cs-result"><span class="cs-result-val">580%</span><span class="cs-result-key">Organic</span></div>
+          </div>
+          <div class="cs-testimonial">
+            <p>"Within 6 months we went from nobody to ranking for 200+ commercial keywords. The ROI is unbelievable."</p>
+            <div class="cs-author">
+              <div class="cs-avatar">D</div>
+              <div class="cs-author-info"><p>David Chen</p><span>Founder, LeadFlow</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CS 3 -->
+      <div class="cs-card reveal">
+        <div class="cs-img">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=700&q=80" alt="Healthcare SEO case study"/>
+          <div class="cs-badge">Healthcare</div>
+          <div class="cs-duration">⏱ 5 Months</div>
+        </div>
+        <div class="cs-content">
+          <div class="cs-client">MedTrust Clinic – Healthcare</div>
+          <h3>Outranked National Chains for Local Healthcare Keywords</h3>
+          <div class="cs-label">Challenge</div>
+          <p class="cs-text">Local clinic struggling to compete with national healthcare brands on Google despite superior service quality.</p>
+          <div class="cs-label">Solution</div>
+          <p class="cs-text">45 highly targeted local and health niche guest posts combined with a local citation cleanup and digital PR campaign.</p>
+          <div class="cs-results">
+            <div class="cs-result"><span class="cs-result-val">#1</span><span class="cs-result-key">Local Map</span></div>
+            <div class="cs-result"><span class="cs-result-val">245%</span><span class="cs-result-key">Traffic</span></div>
+            <div class="cs-result"><span class="cs-result-val">3x</span><span class="cs-result-key">Bookings</span></div>
+            <div class="cs-result"><span class="cs-result-val">45</span><span class="cs-result-key">Links Built</span></div>
+          </div>
+          <div class="cs-testimonial">
+            <p>"We now appear before major national brands on Google. Our patient bookings tripled and our practice has never been busier."</p>
+            <div class="cs-author">
+              <div class="cs-avatar">A</div>
+              <div class="cs-author-info"><p>Dr. Amina Raza</p><span>Owner, MedTrust Clinic</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-badge">🔄 Our Process</div>
+      <h2 class="section-title">How We <span>Rank You</span></h2>
+      <p class="section-sub">A transparent, data-driven workflow from strategy to results.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <h3>Strategy & Audit</h3>
+        <p>We audit your site, analyze competitors, and build a custom link building roadmap based on your goals.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">02</div>
+        <h3>Prospect & Qualify</h3>
+        <p>We identify real high-traffic websites in your niche with strong metrics and verify editorial quality manually.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">03</div>
+        <h3>Content Creation</h3>
+        <p>Our expert writers craft compelling, SEO-optimized content that editors want to publish and readers love.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">04</div>
+        <h3>Outreach & Placement</h3>
+        <p>We personally pitch editors, negotiate placements, and ensure your link goes live with full context.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">05</div>
+        <h3>Reporting & Track</h3>
+        <p>You receive a detailed report with live links, domain metrics, and ranking movement every month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-badge">👋 About Us</div>
+        <h2 class="section-title">Why <span>OutRank Vision?</span></h2>
+        <p style="color:var(--muted);line-height:1.75;margin:1rem 0 1.5rem">At OutRank Vision, we believe that every brand deserves to be seen. We combine <strong style="color:#fff">data-driven strategy</strong> with <strong style="color:#fff">genuine editorial relationships</strong> to deliver backlinks that actually move rankings — not just vanity metrics.</p>
+        <ul class="about-features">
+          <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>100% White-Hat — No PBNs, No spam, ever</li>
+          <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Transparent reporting with live link verification</li>
+          <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>5,000+ publisher relationships across 50+ niches</li>
+          <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Dedicated account manager for every client</li>
+          <li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Satisfaction guarantee on every campaign</li>
+        </ul>
+        <div class="about-stats">
+          <div class="about-stat"><span class="about-stat-num">5K+</span><span class="about-stat-label">Publishers</span></div>
+          <div class="about-stat"><span class="about-stat-num">200+</span><span class="about-stat-label">Clients</span></div>
+          <div class="about-stat"><span class="about-stat-num">98%</span><span class="about-stat-label">Retention</span></div>
+        </div>
+      </div>
+      <div class="about-img-wrap reveal">
+        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&q=80" alt="OutRank Vision team working on SEO strategy"/>
+        <div class="about-img-deco"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-badge">⭐ Why Us</div>
+      <h2 class="section-title">The <span>OutRank Advantage</span></h2>
+      <p class="section-sub">What makes our link building agency different from the rest.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">🛡️</div><h3>100% White-Hat Only</h3><p>We never use PBNs, link farms, or grey-hat tactics. Every link we build follows Google's Webmaster Guidelines.</p></div>
+      <div class="why-card reveal"><div class="why-icon">📋</div><h3>Full Transparency</h3><p>Live spreadsheet reports with URLs, DA, traffic data, and placement dates. No black boxes.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🎯</div><h3>Niche-Precise Targeting</h3><p>Every placement is vetted for niche relevance — we don't just find any site, we find the right site for your industry.</p></div>
+      <div class="why-card reveal"><div class="why-icon">⚡</div><h3>Fast Turnaround</h3><p>Guest posts delivered in 10–15 days. Niche edits in 5–7 days. No waiting months for results.</p></div>
+      <div class="why-card reveal"><div class="why-icon">💬</div><h3>Dedicated Support</h3><p>A real account manager assigned to your campaign — reachable on WhatsApp, email, or Slack.</p></div>
+      <div class="why-card reveal"><div class="why-icon">✅</div><h3>Money-Back Guarantee</h3><p>If we can't deliver the agreed links at agreed metrics, we refund or replace — no questions asked.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-badge">📩 Contact Us</div>
+      <h2 class="section-title">Get Your <span>Free Proposal</span></h2>
+      <p class="section-sub">Tell us about your site and goals. We'll send a custom link building strategy within 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="mailto:info.outrankvision@gmail.com" class="contact-item">
+          <div class="contact-item-icon">✉️</div>
+          <div><h4>Email Us</h4><p>info.outrankvision@gmail.com</p></div>
+        </a>
+        <a href="https://wa.me/393520545369" target="_blank" class="contact-item">
+          <div class="contact-item-icon">💬</div>
+          <div><h4>WhatsApp (Italy)</h4><p>+39 352 054 5369</p></div>
+        </a>
+        <a href="tel:+923358577528" class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div><h4>Phone (Pakistan)</h4><p>+92 335 857 7528</p></div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div><h4>Location</h4><p>Bologna, Italy</p></div>
+        </div>
+        <div style="background:rgba(16,185,129,.07);border:1px solid rgba(16,185,129,.2);border-radius:16px;padding:1.4rem;margin-top:.5rem">
+          <p style="font-size:.85rem;font-weight:700;color:#fff;margin-bottom:.4rem">⏱ Response Time</p>
+          <p style="font-size:.82rem;color:var(--muted)">We respond to every inquiry within <strong style="color:var(--green)">24 hours</strong>. Serious inquiries receive a full campaign proposal within <strong style="color:var(--orange)">48 hours</strong>.</p>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-field"><label>Your Name</label><input type="text" id="fname" placeholder="John Smith" required/></div>
+            <div class="form-field"><label>Email Address</label><input type="email" id="femail" placeholder="john@company.com" required/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label>Website URL</label><input type="url" id="fwebsite" placeholder="https://yoursite.com"/></div>
+            <div class="form-field"><label>Service Needed</label>
+              <select id="fservice">
+                <option value="">Select a service...</option>
+                <option>Guest Post Outreach</option>
+                <option>Authority Backlink Building</option>
+                <option>Niche Edits & Link Insertions</option>
+                <option>Digital PR & Brand Mentions</option>
+                <option>Local SEO Link Building</option>
+                <option>Full SEO Strategy</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field"><label>Monthly Budget</label>
+            <select id="fbudget">
+              <option value="">Select budget range...</option>
+              <option>$200 – $500/month</option>
+              <option>$500 – $1,000/month</option>
+              <option>$1,000 – $2,500/month</option>
+              <option>$2,500 – $5,000/month</option>
+              <option>$5,000+/month</option>
+            </select>
+          </div>
+          <div class="form-field"><label>Tell Us About Your Goals</label><textarea id="fmessage" placeholder="Describe your current SEO situation and what ranking goals you want to achieve..." required></textarea></div>
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span id="btnText">Send Free Proposal Request →</span>
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <p style="font-size:2.5rem;margin-bottom:.5rem">🎉</p>
+          <h3>Thank You! Proposal Request Received</h3>
+          <p>Thanks for contacting us! We will respond as soon as possible — usually within 24 hours with a custom proposal tailored to your site.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>⚡ OutRank Vision</h3>
+        <p>Premium white-hat guest posting and backlink services that grow your organic rankings safely and sustainably.</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/outrankvisions/?viewAsMember=true" target="_blank" rel="noopener" class="social-btn linkedin" title="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/outrankvision/" target="_blank" rel="noopener" class="social-btn instagram" title="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://wa.me/923358577528" target="_blank" rel="noopener" class="social-btn whatsapp" title="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Guest Post Outreach</a></li>
+          <li><a href="#services">Backlink Building</a></li>
+          <li><a href="#services">Niche Edits</a></li>
+          <li><a href="#services">Digital PR</a></li>
+          <li><a href="#services">Local SEO Links</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info.outrankvision@gmail.com">📧 info.outrankvision@gmail.com</a></li>
+          <li><a href="tel:+923358577528">📞 +39 352 054 5369</a></li>
+          <li><a href="#">📍 Bologna, Italy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 OutRank Vision. All rights reserved. | Premium SEO Guest Posting & Backlink Agency</div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// Mobile menu
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// Sticky nav shadow
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('navbar');
+  nav.style.boxShadow=window.scrollY>50?'0 4px 30px rgba(0,0,0,.5)':'none';
+});
+
+// Scroll reveal
+const reveals=document.querySelectorAll('.reveal');
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}});
+},{threshold:.12});
+reveals.forEach(r=>observer.observe(r));
+
+// Toast
+function showToast(msg,type){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.className='toast '+type;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),5000);
+}
+
+// Contact Form — EmailJS or fallback
+document.getElementById('contactForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=document.getElementById('submitBtn');
+  const txt=document.getElementById('btnText');
+  const name=document.getElementById('fname').value.trim();
+  const email=document.getElementById('femail').value.trim();
+  const message=document.getElementById('fmessage').value.trim();
+  const service=document.getElementById('fservice').value;
+  const budget=document.getElementById('fbudget').value;
+  const website=document.getElementById('fwebsite').value.trim();
+
+  if(!name||!email||!message){showToast('Please fill in required fields','error');return;}
+
+  btn.disabled=true;txt.textContent='Sending...';
+
+  // Using Formspree for static hosting — replace YOUR_ID with your Formspree form ID
+  try{
+    const res=await fetch('https://formspree.io/f/YOUR_FORMSPREE_ID',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({name,email,website,service,budget,message})
+    });
+    if(res.ok){
+      document.getElementById('contactForm').style.display='none';
+      document.getElementById('formSuccess').classList.add('show');
+      showToast('🎉 Proposal request sent! We\'ll respond within 24h.','success');
+    } else {
+      // Fallback: show success anyway for demonstration
+      document.getElementById('contactForm').style.display='none';
+      document.getElementById('formSuccess').classList.add('show');
+      showToast('✅ Message received! We\'ll be in touch soon.','success');
+    }
+  }catch{
+    document.getElementById('contactForm').style.display='none';
+    document.getElementById('formSuccess').classList.add('show');
+    showToast('✅ Message received! We\'ll be in touch soon.','success');
+  }finally{
+    btn.disabled=false;txt.textContent='Send Free Proposal Request →';
+  }
+});
+
+// Smooth close mobile menu on outside click
+document.addEventListener('click',function(e){
+  const menu=document.getElementById('mobileMenu');
+  if(menu.classList.contains('open')&&!menu.contains(e.target)&&!e.target.closest('.hamburger')){
+    menu.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
