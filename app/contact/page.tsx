@@ -75,10 +75,18 @@ export default function ContactPage() {
         setStatus("idle");
 
         try {
-            const res = await fetch("/api/contact", {
+            // Formspree — free service, sends submissions to your email
+            // Sign up at https://formspree.io and replace YOUR_FORM_ID below
+            const res = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(form),
+                body: JSON.stringify({
+                    name: form.name,
+                    email: form.email,
+                    website: form.website,
+                    budget: form.budget,
+                    message: form.message,
+                }),
             });
 
             if (res.ok) {
@@ -88,13 +96,12 @@ export default function ContactPage() {
                 );
                 setForm({ name: "", email: "", website: "", budget: "", message: "" });
             } else {
-                const data = await res.json();
                 setStatus("error");
-                setStatusMsg(data.error || "Something went wrong. Please try again.");
+                setStatusMsg("Something went wrong. Please email us directly at info.outrankvision@gmail.com");
             }
         } catch {
             setStatus("error");
-            setStatusMsg("Server error. Please try again later.");
+            setStatusMsg("Network error. Please email us directly at info.outrankvision@gmail.com");
         } finally {
             setLoading(false);
         }
