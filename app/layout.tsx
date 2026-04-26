@@ -8,12 +8,19 @@ export const metadata: Metadata = {
   description:
     "OutRankVision provides high-authority guest posting and white-hat backlink services to boost rankings and organic traffic.",
   keywords: "SEO, guest posting, backlinks, link building, niche edits, OutRankVision",
+
+  icons: {
+    icon: "/favicon.ico",
+  },
+
   openGraph: {
     title: "OutRankVision | Premium SEO & Guest Posting Agency",
     description: "Scale your rankings with high-authority backlinks and white-hat SEO strategies.",
     type: "website",
   },
 };
+
+
 
 export default function RootLayout({
   children,
